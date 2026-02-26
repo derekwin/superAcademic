@@ -46,6 +46,10 @@ The skill activates automatically when working on academic research tasks:
 - **Paper Structure** - Introduction, Methods, Results, Discussion templates
 - **Reviewer Response** - Diplomatic response templates
 
+## Quick Start
+
+See [`docs/showcase.md`](docs/showcase.md) for a complete workflow example.
+
 ## Files
 
 ```
